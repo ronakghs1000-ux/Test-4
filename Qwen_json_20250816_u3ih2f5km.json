@@ -1,0 +1,62 @@
+{
+  "RELIANCE": {
+    "price": 2480.95,
+    "volume": "12.3M",
+    "rsi": 61.2,
+    "macd": { "line": 18.5, "signal": 12.3 },
+    "sma20": 2450.30,
+    "sma50": 2420.75,
+    "recommendation": "Hold",
+    "confidence": 72,
+    "target": 2520.00,
+    "timeframe": "3-5 days"
+  },
+  "TCS": {
+    "price": 3200.00,
+    "volume": "8.1M",
+    "rsi": 58.7,
+    "macd": { "line": 14.2, "signal": 9.8 },
+    "sma20": 3180.45,
+    "sma50": 3155.20,
+    "recommendation": "Buy",
+    "confidence": 85,
+    "target": 3275.00,
+    "timeframe": "5-7 days"
+  },
+  "INFY": {
+    "price": 1450.30,
+    "volume": "6.7M",
+    "rsi": 42.5,
+    "macd": { "line": -5.4, "signal": -8.1 },
+    "sma20": 1465.10,
+    "sma50": 1480.30,
+    "recommendation": "Sell",
+    "confidence": 78,
+    "target": 1380.00,
+    "timeframe": "2-3 days"
+  },
+  "HDFCBANK": {
+    "price": 1530.80,
+    "volume": "9.4M",
+    "rsi": 54.3,
+    "macd": { "line": 8.9, "signal": 5.6 },
+    "sma20": 1515.60,
+    "sma50": 1500.25,
+    "recommendation": "Hold",
+    "confidence": 68,
+    "target": 1550.00,
+    "timeframe": "4-6 days"
+  },
+  "ICICIBANK": {
+    "price": 820.50,
+    "volume": "15.2M",
+    "rsi": 63.1,
+    "macd": { "line": 11.7, "signal": 7.4 },
+    "sma20": 805.30,
+    "sma50": 795.10,
+    "recommendation": "Buy",
+    "confidence": 81,
+    "target": 850.00,
+    "timeframe": "5-7 days"
+  }
+}
